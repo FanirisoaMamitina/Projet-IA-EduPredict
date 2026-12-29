@@ -1,0 +1,75 @@
+{
+  "accuracy": 0.7215189873417721,
+  "precision_macro": 0.7298850574712644,
+  "recall_macro": 0.7379176379176379,
+  "f1_macro": 0.731720430107527,
+  "per_class": {
+    "faible": {
+      "precision": 0.8,
+      "recall": 0.8,
+      "f1-score": 0.8,
+      "support": 20.0
+    },
+    "moyen": {
+      "precision": 0.6896551724137931,
+      "recall": 0.6060606060606061,
+      "f1-score": 0.6451612903225806,
+      "support": 33.0
+    },
+    "eleve": {
+      "precision": 0.7,
+      "recall": 0.8076923076923077,
+      "f1-score": 0.75,
+      "support": 26.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      16,
+      4,
+      0
+    ],
+    [
+      4,
+      20,
+      9
+    ],
+    [
+      0,
+      5,
+      21
+    ]
+  ],
+  "labels": [
+    "faible",
+    "moyen",
+    "eleve"
+  ],
+  "n_train": 316,
+  "n_test": 79,
+  "class_counts": {
+    "faible": 100,
+    "moyen": 165,
+    "eleve": 130
+  },
+  "cv_f1_macro": {
+    "reference_classe_majoritaire": 0.196,
+    "sans_notes": 0.499,
+    "avec_G1": 0.738,
+    "avec_G1_sans_absences": 0.721
+  },
+  "features": [
+    "age",
+    "studytime",
+    "failures",
+    "absences",
+    "Medu",
+    "Fedu",
+    "health",
+    "G1",
+    "famsup",
+    "schoolsup",
+    "internet",
+    "activities"
+  ]
+}
