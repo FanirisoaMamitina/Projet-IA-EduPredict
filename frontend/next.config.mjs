@@ -25,11 +25,17 @@ const securityHeaders = [
   { key: 'Content-Security-Policy-Report-Only', value: contentSecurityPolicy },
 ]
 
+// Export statique (Hugging Face) uniquement si STATIC_EXPORT=1 ; Docker reste inchangé
+const isStatic = process.env.STATIC_EXPORT === '1'
+
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   images: {
     unoptimized: true,
   },
+  ...(isStatic
+    ? { output: 'export', trailingSlash: true }
+    : {
   async headers() {
     return [
       {
@@ -38,6 +44,7 @@ const nextConfig = {
       },
     ]
   },
+      }),
 }
 
 export default nextConfig
