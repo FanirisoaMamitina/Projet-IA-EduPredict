@@ -6,3 +6,5 @@ node_modules/
 .next/
 
 mlruns/
+
+drift_report*.html
